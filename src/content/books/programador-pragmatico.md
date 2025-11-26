@@ -5,7 +5,7 @@ img: programador-pragmatico.jpg
 readtime: 344
 description: Un libro clásico para mejorar en programación
 buy:
-  spain: https://amzn.to/3BaK8WQ
+  mexico: https://www.amazon.com.mx/El-programador-pragm%C3%A1tico-Edici%C3%B3n-especial/dp/8441545871
   usa: https://www.amazon.com/-/es/Andrew-Hunt/dp/020161622X
 ---
 

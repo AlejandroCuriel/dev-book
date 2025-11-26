@@ -5,7 +5,7 @@ img: learning-typescript.jpg
 readtime: 301
 description: Domina TypeScript de 0 a experto
 buy:
-  spain: https://amzn.to/3zlkdes
+  mexico: https://www.amazon.com.mx/Learning-Typescript-Development-Type-Safe-JavaScript/dp/1098110331
   usa: https://www.amazon.com/-/es/Josh-Goldberg/dp/1098110331
 ---
 
